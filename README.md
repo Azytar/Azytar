@@ -1,20 +1,22 @@
 # Azytar
 
-Linux · Systems programming · Computer graphics
+I build tools for my Linux desktop in **Rust**. Maverick decides where my terminal window goes. IZAR decides where each dot in `⣿` goes.
 
-I write software for Linux, mostly in Rust. I like understanding the layers beneath an application, from window management and process control to text rendering and GPU pipelines.
+## [Maverick](https://github.com/Azytar/Maverick) · X11 window manager
 
-## Selected projects
+Maverick tiles windows in columns that scroll horizontally. Adding a column leaves the others at their original width.
 
-| Project | What it does |
-| :--- | :--- |
-| [Maverick](https://github.com/Azytar/Maverick) | A tiling window manager for X11 with a scroll-based layout. |
-| [Aura](https://github.com/Azytar/Aura) | A terminal emulator with its own VT core, text stack and Vulkan renderer. |
-| [maverickctl](https://github.com/Azytar/maverickctl) | An independent Unix control client for Maverick. |
+Press <kbd>Super</kbd> + <kbd>O</kbd> to zoom out. Maverick scales a live preview of each window. You can see more of your desktop without making your browser rewrap a single line of text.
 
-## Interests
+[Architecture](https://github.com/Azytar/Maverick#architecture) · [How Overview works](https://github.com/Azytar/Maverick#overview-is-a-navigation-viewport) · [`maverickctl`](https://github.com/Azytar/Maverick#maverickctl)
 
-Rust, X11, Vulkan, Unix interfaces, rendering, and systems that are easy to reason about.
+## [IZAR](https://github.com/Azytar/Izar) · Vulkan terminal emulator
+
+IZAR has its own VT parser, text shaping pipeline and Vulkan renderer. I can test how text wraps and where the cursor lands after a resize without starting X11 or touching the GPU.
+
+A fallback font once left visible gaps in Braille plots. Now the shader positions the eight dots in `⣿` on a 2 × 4 grid, keeping the spacing even across cell boundaries.
+
+[Architecture](https://github.com/Azytar/Izar/blob/main/docs/ARCHITECTURE.md) · [Why Braille plots had gaps](https://github.com/Azytar/Izar/blob/main/docs/CELL_GRAPHICS.md#why-braille-plots-had-gaps)
 
 ---
 
