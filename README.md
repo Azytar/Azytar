@@ -18,4 +18,4 @@ A **terminal emulator** written in Rust with a Vulkan renderer. It draws borders
 
 ---
 
-*Simple doesn't mean easy.*
+*I want to understand every step between a keystroke and the pixels it changes.*
